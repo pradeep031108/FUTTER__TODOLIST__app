@@ -1,2 +1,3 @@
-# FUTTER__TODOLIST__app
-A Simple calculator app build with flutter supporting basic arithmetic operations.
+# todolist_app
+
+A new Flutter project.
